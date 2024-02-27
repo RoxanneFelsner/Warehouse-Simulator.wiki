@@ -1,10 +1,6 @@
 # [**Home**](Home)
 
 # Terv
-- [**Komponens diagram**](Komponens%20diagram)
-- [**Megvalósíthatósági terv**](Megval%C3%B3s%C3%ADthat%C3%B3s%C3%A1gi%20terv)
-
-# Terv
 
 * [Megvalósíthatósági terv](Megval%C3%B3s%C3%ADthat%C3%B3s%C3%A1gi%20terv)
 * [UI wireframe](UI%20wireframe)
