@@ -11,5 +11,5 @@
 ## UML diagramok
 
 * [Eset diagram](Eset%20diagram)
-* [Class diagram](Class%20diagram)
+* [Osztály diagram](Class%20diagram)
 * [Komponens diagram](Komponens%20diagram)
