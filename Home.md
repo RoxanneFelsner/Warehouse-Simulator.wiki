@@ -4,18 +4,18 @@ A szimuláció rövid összefoglalása: ---
 
 [Megvalósíthatósági terv](Megval%C3%B3s%C3%ADthat%C3%B3s%C3%A1gi%20terv)
 
-\[Funkcionális specifikáció\](Funkcionális specifikáció)
+[Funkcionális specifikáció](Funkcion%C3%A1lis%20specifik%C3%A1ci%C3%B3)
 
-\[Nem funkcionális specifikáció\](Nem funkcionális specifikáció)
+[Nem funkcionális specifikáció](Nem%20funkcion%C3%A1lis%20specifik%C3%A1ci%C3%B3)
 
-\[Wireframe\](Wireframe)
+[Wireframe](Wireframe)
 
-\[Felhasználói történet\](Felhasználói történet)
+[Felhasználói történet](Felhaszn%C3%A1l%C3%B3i%20t%C3%B6rt%C3%A9net)
 
 # UML diagramok
 
-\[Használati eset diagram\](Használati eset diagram)
+[Eset diagram](Haszn%C3%A1lati%20eset%20diagram)
 
-\[Komponens diagram\](Komponens diagram)
+[Komponens diagram](Komponens%20diagram)
 
-\[Osztály diagram\](Osztály diagram)
+[Osztály diagram](Oszt%C3%A1ly%20diagram)
