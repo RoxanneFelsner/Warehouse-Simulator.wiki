@@ -1,0 +1,1 @@
+![Szofttech usecase diag.svg](uploads/bcb4a7b3852be6b3ff5fcb23b69e5e28/Szofttech_usecase_diag.svg)
