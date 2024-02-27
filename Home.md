@@ -1,4 +1,4 @@
-A szimuláció rövid összefoglalása: Bruh blaaa 😁😁😁
+A szimuláció rövid összefoglalása: ---
 
 # Terv
 
