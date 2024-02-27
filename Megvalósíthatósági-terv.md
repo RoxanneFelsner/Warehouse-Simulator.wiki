@@ -1,14 +1,14 @@
 Humán erőforrások:
 
-* 3 programozó, szoftvertervező és tesztelő
-* 1 Scrum mester
-* 1 termékgazdag
+* 3 programozó, szoftvertervező és tesztelő (3\*52 óra)
+* 1 Scrum mester (25 óra)
+* 1 termékgazdag (6 óra)
 
 Hardver erőforrások:
 
 * 3 fejlesztői számítógép
-* hardverigény: 
-  * Windows(7+, 64 bit)/Mac (11+)/Arc Linux/Fedora Linux operációs rendszerekkel 
+* hardverigény:
+  * Windows(7+, 64 bit)/Mac (11+)/Arc Linux/Fedora Linux operációs rendszerekkel
   * beépített DX10, DX11-et támogató GPU-val
   * 8GB+ RAM
 
@@ -29,5 +29,5 @@ Karbantartás:
 
 Összegzés:
 
-* A megvalósítás időtartama: 3 óra (currently)
-* Költség: Nincs
+* A megvalósítás időtartama: 200
+* Költség: -
