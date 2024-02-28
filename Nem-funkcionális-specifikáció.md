@@ -2,10 +2,10 @@
 
 #### Hatékonyság:
 
-* közepes mértékű terhelés a processzorra, memória és háttértár részére
+* közepes mértékű terhelés a processzorra, a memória és háttértár részére
 * hálózati kapcsolatot nem igényel
-* Minimális követelmény: Intel Core i3 5. generációs processzor, 4GB ram
-* Ajánlott követelmény: Intel Core i5 5. generációs processzor, 8GB ram,
+* minimális követelmény: Intel Core i3 5. generációs processzor, 4GB ram
+* ajánlott követelmény: Intel Core i5 5. generációs processzor, 8GB ram,
 * gyors válaszidő minden bevitelre egy alsó kategóriás számítógépen
 
 #### Megbízhatóság:
@@ -15,7 +15,7 @@
 
 #### Biztonság:
 
-* Szimuláció esetén nem releváns, tényleges használat esetén további tárgyalást igényel
+* szimuláció esetén nem releváns, tényleges használat esetén további tárgyalást igényel
 
 #### Hordozhatóság:
 
