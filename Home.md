@@ -2,7 +2,7 @@
 
 Adott egy raktár térképe, és az abban elhelyezkedő állványok, illetve az abban mozgó robotok. A robotok feladata, hogy bizonyos célokat érjenek el anélkül, hogy összeütköznének, vagy fölöslegesen nagy kitérőt tennének meg az útvonalon. Ezt egy központi kezelőegység fogja biztosítani.
 
-A raktárat kezelő személy két opció közül választhat. Vagy egy új szimulációt indít, vagy egy már korábbi szimulációt elemez. Míg az új szimulációnál limitált lehetőségei vannak, főként megfigyelő szerepe van, addig az elemzést már több eszköz segítségével végezheti úgy, mint az elemzett szimuláció megállítása, gyorsítása, lassítása, részletesebb adatok elérése.
+A raktárat kezelő személy két opció közül választhat. Vagy egy új szimulációt indít, vagy egy már korábbi szimulációt elemez. Míg az új szimulációnál limitált lehetőségei vannak, főként megfigyelő szerepe van, addig az elemzést már több eszköz segítségével végezheti. Ezek közül néhány például az elemzett szimuláció megállítása, gyorsítása, lassítása, részletesebb adatok elérése.
 
 # Terv
 
