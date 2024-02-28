@@ -1,0 +1,1 @@
+![Wireframe.svg](uploads/a8a2bb00eb886e4bf31b52f84930c874/Wireframe.svg)
