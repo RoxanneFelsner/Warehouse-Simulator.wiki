@@ -27,6 +27,10 @@ Karbantartás:
 
 * A szoftver bizonyos hardvereken keletkező hibáiért a fejlesztői csapat felelősséget nem vállal, így karbantartást nem tudunk biztosítani
 
+Frissítés:
+
+* Abban az esetben, ha a felhasználó egyéb extra funkcionalitásokat, finomításokat, változtatásokat igényel, úgy elvárt lesz egy új projekt meghirdetése, illetve a fejlesztők megfelelő kompenzálása ezzel az új projekttel eltöltött munkaórák számának függvényében.
+
 Összegzés:
 
 * A megvalósítás időtartama: 200
