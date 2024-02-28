@@ -10,6 +10,6 @@ A szimuláció rövid összefoglalása: ---
 
 # UML diagramok
 
-* [Eset diagram](Haszn%C3%A1lati%20eset%20diagram)
+* [Eset diagram](Eset%20diagram)
 * [Osztály diagram](Oszt%C3%A1ly%20diagram)
 * [Komponens diagram](Komponens%20diagram)
