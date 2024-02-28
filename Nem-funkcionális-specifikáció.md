@@ -28,3 +28,19 @@
 * külön leírás, magyarázat nem szükséges
 
 ## Menedzselési követelmények
+
+#### Környezet:
+
+* külső szerver nem szükséges a működéséhez
+
+#### Működés
+
+* általában rövid futási idő, maximum 2 óra (input-függő)
+* gyakori használat
+
+#### Fejlesztés
+
+* C# nyelv, Unity Editor környezet
+* Unit Test
+* dokumentáció
+* objektumorientált szemlélet
