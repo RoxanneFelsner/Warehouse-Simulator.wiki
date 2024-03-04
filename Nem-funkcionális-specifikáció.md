@@ -10,7 +10,7 @@
 
 #### Megbízhatóság:
 
-* helyes használat esetén csupán tájékoztató jellegű üzenetek jellenek meg
+* helyes használat esetén csupán tájékoztató jellegű üzenetek jelennek meg
 * hibás bevitel esetén hibaüzenet jelenik meg
 
 #### Biztonság:
