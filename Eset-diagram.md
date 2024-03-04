@@ -1,1 +1,1 @@
-![Szofttech_usecase_diag__colored_.svg](uploads/be88cb294a47b8da488f74336bb9d083/Szofttech_usecase_diag__colored_.svg)
+![Szofttech usecase diag (colored).svg](uploads/76d2ac5e6d0fb3c02bb9417d91d8f334/Szofttech_usecase_diag__colored_.svg)
