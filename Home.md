@@ -15,5 +15,5 @@ A raktárat kezelő személy két opció közül választhat. Vagy egy új szimu
 # UML diagramok
 
 * [Eset diagram](Eset%20diagram)
-* [Osztály diagram](Oszt%C3%A1ly%20diagram)
+* [Osztály diagram](Class%20diagram)
 * [Komponens diagram](Komponens%20diagram)
