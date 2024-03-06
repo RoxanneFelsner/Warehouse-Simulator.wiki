@@ -1,4 +1,4 @@
-A könnyebb átláthatóság érdekében az eredeti osztálydiagramot az alább látott módon több, kisebb részben is megjelenítjük.
+A könnyebb átláthatóság érdekében az eredeti osztálydiagramot az alább látott módon több, kisebb részben is megjelenítjük. Minden egységben a főbb osztályokat sötétebb színnel jelöltük
 
 A teljes osztálydiagram:![ClassDiag-All_together.drawio.svg](uploads/93d7a0a7e672f6dee65b7ba95eabd5ac/ClassDiag-All_together.drawio.svg)
 
