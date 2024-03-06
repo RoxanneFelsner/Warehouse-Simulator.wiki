@@ -39,7 +39,7 @@
 	- Szimuláció végén a releváns adatok mentése a felhasználó által megadott fájlba
 
 #### Elemzés indítása előtt:
-- Konfigurációs fájl, illetve naplófájl megadása
+- Térképfájl, illetve naplófájl megadása
 
 #### Elemzés:
 - Elemzés megszakítása és kilépés
