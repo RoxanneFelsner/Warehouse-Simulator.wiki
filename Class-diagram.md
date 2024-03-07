@@ -1,6 +1,6 @@
 A könnyebb átláthatóság érdekében az eredeti osztálydiagramot az alább látott módon több, kisebb részben is megjelenítjük. Minden egységben a főbb osztályokat sötétebb színnel jelöltük
 
-A teljes osztálydiagram: ![ClassDiag-All_together.drawio.svg](uploads/fbf7622a335626431e1ec0ec16ac8195/ClassDiag-All_together.drawio.svg)
+A teljes osztálydiagram:![ClassDiag-All_together.drawio.svg](uploads/ecf1f1c2b8ae0f9d2bfe2112077c1d8b/ClassDiag-All_together.drawio.svg)
 
 A model szimulációhoz tartozó része:![ClassDiag-Simulation.drawio.svg](uploads/8592140437c082b0c39cef87bc1a93dd/ClassDiag-Simulation.drawio.svg)
 
