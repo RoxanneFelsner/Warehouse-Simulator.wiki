@@ -1,1 +1,1 @@
-![Component Diagram_VER2.svg](uploads/d3f860aa5b236cf76e36c0fe8383d537/Component_Diagram_VER2.svg)
+![Component Diagram.svg](uploads/3cd6305970c7e2f2e48fb125a4545aa1/Component_Diagram.svg)
