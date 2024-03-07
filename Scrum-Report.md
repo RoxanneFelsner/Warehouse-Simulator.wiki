@@ -13,14 +13,15 @@
 | 1 | \- | \- | \- | 0% |  |
 | 2 | 5 | 5 | 5 | 5% |  |
 | 3 | 5 | 5 | 4 | 75% |  |
+| 4 |  |  |  | 100% |  |
 
 ## Akadályok
 
-| Elakadás | Megoldva | Megoldás |
-|----------|----------|----------|
-| (Feladat fájl példában) A konfigurációs fájl "TeamSize" paramétere és az Agents fájl első sora eltérő számokat tartalmaz | Igen | Beszélni a PO-val |
-| (Feladat fájl példában) A naplófájlban az "events" rész elrendezése nem világos | Igen | Beszélni a PO-val |
-| (Feladat fájl példában) A naplófájlban megadott koordináták nagyon kicsinek tűnnek | Igen | Beszélni a PO-val |
+| Elakadás | Hét | Megoldva | Megoldás |
+|----------|-----|----------|----------|
+| (Feladat fájl példában) A konfigurációs fájl "TeamSize" paramétere és az Agents fájl első sora eltérő számokat tartalmaz | 3 | Igen | Beszélni a PO-val |
+| (Feladat fájl példában) A naplófájlban az "events" rész elrendezése nem világos | 3 | Igen | Beszélni a PO-val |
+| (Feladat fájl példában) A naplófájlban megadott koordináták nagyon kicsinek tűnnek | 3 | Igen | Beszélni a PO-val |
 
 ## Tervezés
 
