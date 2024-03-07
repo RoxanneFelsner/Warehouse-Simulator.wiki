@@ -7,6 +7,7 @@
 * minimális követelmény: Intel Core i3 5. generációs processzor, 4GB ram
 * ajánlott követelmény: Intel Core i5 5. generációs processzor, 8GB ram,
 * gyors válaszidő minden bevitelre egy alsó kategóriás számítógépen
+* nagy méretű pálya, illetve szignifikáns számú robot reszponzív vezérlésére is képes
 
 #### Megbízhatóság:
 
