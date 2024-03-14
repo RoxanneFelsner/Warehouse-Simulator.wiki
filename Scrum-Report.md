@@ -46,7 +46,7 @@
 <tr>
 <td>GitLab tárhely túllépés</td>
 <td>5</td>
-<td>Folyamatban</td>
+<td>Nem, de van Workaround</td>
 <td>
 
 Beszélni a PO-val/Mátéval
