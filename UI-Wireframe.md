@@ -1,1 +1,1 @@
-![Wireframe.svg](uploads/1d0db480b92f6a52c05d9b9c0c7f8cab/Wireframe.svg)
+* ![Wireframe.svg](uploads/5ff024ffe21bb6387bb60c01e34dab9f/Wireframe.svg)
