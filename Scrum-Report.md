@@ -15,7 +15,7 @@
 | 3 | 1 | 5 | 5 | 4 | 75% |  |
 | 4 | 1 | 5 | 5 | 5 | 100% |  |
 | 5 | 2 | 5 | 4 | 2 | 0% |  |
-| 6 | 2 | 4 | 5 | 3 | 10% |  |
+| 6 | 2 | 4 | 5 | 3 | 20% |  |
 
 ## Akadályok
 
@@ -72,4 +72,5 @@ WORKAROUND: Saját GitHub használata
 
 ## Események
 
-- Retrospective meeting board: [Google JamBoard](https://jamboard.google.com/d/1OUlzdkL49e0wiq6cBHifTs90BPk4CHlfkmPYGzIrV4M/edit?usp=sharing)
+- 1\. Retrospective meeting board: [Google JamBoard](https://jamboard.google.com/d/1OUlzdkL49e0wiq6cBHifTs90BPk4CHlfkmPYGzIrV4M/edit?usp=sharing)
+  * Alkalmazott technika: Start, Stop, Continue
