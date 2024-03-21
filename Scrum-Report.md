@@ -58,7 +58,7 @@ WORKAROUND: Saját GitHub használata
 <tr>
 <td>Bemeneti fájl példa ismeretlen jelöléseket tartalmaz</td>
 <td>6</td>
-<td>Folyamatban</td>
+<td>Igen</td>
 <td>Beszélni a PO-val</td>
 </tr>
 </table>
