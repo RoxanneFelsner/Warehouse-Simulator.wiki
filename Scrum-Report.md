@@ -15,6 +15,7 @@
 | 3 | 1 | 5 | 5 | 4 | 75% |  |
 | 4 | 1 | 5 | 5 | 5 | 100% |  |
 | 5 | 2 | 5 | 4 | 2 | 0% |  |
+| 6 | 2 | 4 | 5 | 3 | 10% |  |
 
 ## Akadályok
 
@@ -45,8 +46,8 @@
 </tr>
 <tr>
 <td>GitLab tárhely túllépés</td>
-<td>5</td>
-<td>Nem, de van Workaround</td>
+<td>5-6</td>
+<td>Igen</td>
 <td>
 
 Beszélni a PO-val/Mátéval
@@ -54,10 +55,21 @@ Beszélni a PO-val/Mátéval
 WORKAROUND: Saját GitHub használata
 </td>
 </tr>
+<tr>
+<td>Bemeneti fájl példa ismeretlen jelöléseket tartalmaz</td>
+<td>6</td>
+<td>Folyamatban</td>
+<td>Beszélni a PO-val</td>
+</tr>
 </table>
 
 ## Tervezés
 
 - Használt technológia: C# Unity
+- Issue Board: [Trello](https://trello.com/invite/b/VtemS1SO/ATTI0262032d1eaabe1a1668edaebcfaebf71060A461/software-technology-bs)
 - 1\. Futam cél: Tervezés teljes megvalósítása
-- 2\. Futam cél: TBD
+- 2\. Futam cél: Unity Rendszer előkészítése, főmenü és config-beolvasás megvalósítása
+
+## Események
+
+- Retrospective meeting board: [Google JamBoard](https://jamboard.google.com/d/1OUlzdkL49e0wiq6cBHifTs90BPk4CHlfkmPYGzIrV4M/edit?usp=sharing)
