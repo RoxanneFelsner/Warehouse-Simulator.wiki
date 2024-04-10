@@ -4,6 +4,6 @@ A könnyebb átláthatóság érdekében az eredeti osztálydiagramot az alább 
 
 ### A model szimulációhoz tartozó része: ![ClassDiag-Simulation.drawio.svg](uploads/c97a70df4ab8844b6cc11305bf2cca5e/ClassDiag-Simulation.drawio.svg)
 
-### A model elemzéshez tartozó része![ClassDiag-Analysis.drawio.svg](uploads/24bc7e9dc8e1365fe062be92e0656ed0/ClassDiag-Analysis.drawio.svg)
+### A model elemzéshez tartozó része: ![ClassDiag-Analysis.drawio.svg](uploads/87e7ffad0eebcecdc26bb562b36ee00d/ClassDiag-Analysis.drawio.svg)
 
 ### A kezelőfelület teljes egésze: ![ClassDiag-UI.drawio.svg](uploads/03a980406a99f0530b2592bab5b1f02a/ClassDiag-UI.drawio.svg)
