@@ -83,6 +83,7 @@ WORKAROUND: Saját GitHub használata
 - Issue Board: [Trello](https://trello.com/invite/b/VtemS1SO/ATTI0262032d1eaabe1a1668edaebcfaebf71060A461/software-technology-bs)
 - 1\. Futam cél: Tervezés teljes megvalósítása
 - 2\. Futam cél: Unity Rendszer előkészítése, főmenü és config-beolvasás megvalósítása
+- 3\. Futam cél: Fő funkcionalitások megvalósítása, nagyobb hibák megjavítása
 
 ## Események
 
