@@ -1,4 +1,4 @@
-# Csapatnév: 6. Csapat
+# Csapatnév: CsipetCsapat (korábban 2. Csapat)
 
 ## Tagok
 
@@ -92,3 +92,4 @@ WORKAROUND: Saját GitHub használata
   * Alkalmazott technika: Start, Stop, Continue
 - 2\. Retrospective meeting board: [Google Jamboard](https://jamboard.google.com/d/1xFgilhKFz5B-cMLohE8NL8NNA3keFAqGIcBp7AfJb14/edit?usp=sharing)
   * Alkalmazott technika: Start, Stop, Continue
+- Kerfuś
