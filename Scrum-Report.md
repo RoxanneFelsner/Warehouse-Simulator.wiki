@@ -29,7 +29,8 @@
 
 | Hét | Kommunikáció | Motiváció | Munkamegosztás | Elkészültség | Hiányzó |
 |-----|--------------|-----------|----------------|--------------|---------|
-| 8 | 5 | 5 | 5 | 40% | Gergő (bejelentett) |
+| 8 | 5 | 5 | 5 | 25% | Gergő (bejelentett) |
+| 9 | 4 | 4 | 4 | 50% |  |
 
 ## Akadályok
 
@@ -88,4 +89,6 @@ WORKAROUND: Saját GitHub használata
 ## Események
 
 - 1\. Retrospective meeting board: [Google JamBoard](https://jamboard.google.com/d/1OUlzdkL49e0wiq6cBHifTs90BPk4CHlfkmPYGzIrV4M/edit?usp=sharing)
+  * Alkalmazott technika: Start, Stop, Continue
+- 2\. Retrospective meeting board: [Google Jamboard](https://jamboard.google.com/d/1xFgilhKFz5B-cMLohE8NL8NNA3keFAqGIcBp7AfJb14/edit?usp=sharing)
   * Alkalmazott technika: Start, Stop, Continue
