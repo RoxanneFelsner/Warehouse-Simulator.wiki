@@ -33,6 +33,12 @@
 | 9 | 4 | 4 | 4 | 50% |  |
 | 10 | 5 | 5 | 5 | 100% |  |
 
+### Sprint 4
+
+| Hét | Kommunikáció | Motiváció | Munkamegosztás | Elkészültség | Hiányzó |
+|-----|--------------|-----------|----------------|--------------|---------|
+| 11 | 4 | 3 | 4 | 15% | Gergő (bejelentett) |
+
 ## Akadályok
 
 <table>
