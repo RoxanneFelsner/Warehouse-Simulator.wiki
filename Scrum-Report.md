@@ -38,6 +38,7 @@
 | Hét | Kommunikáció | Motiváció | Munkamegosztás | Elkészültség | Hiányzó |
 |-----|--------------|-----------|----------------|--------------|---------|
 | 11 | 4 | 3 | 4 | 15% | Gergő (bejelentett) |
+| 13 | 5 | 5 | 5 | 100% |  |
 
 ## Akadályok
 
@@ -92,6 +93,7 @@ WORKAROUND: Saját GitHub használata
 - 1\. Futam cél: Tervezés teljes megvalósítása
 - 2\. Futam cél: Unity Rendszer előkészítése, főmenü és config-beolvasás megvalósítása
 - 3\. Futam cél: Fő funkcionalitások megvalósítása, nagyobb hibák megjavítása
+- 4\. Futam cél: Tesztelés, Kód letisztítása, hátralevő bugfixek
 
 ## Események
 
@@ -99,4 +101,5 @@ WORKAROUND: Saját GitHub használata
   * Alkalmazott technika: Start, Stop, Continue
 - 2\. Retrospective meeting board: [Google Jamboard](https://jamboard.google.com/d/1xFgilhKFz5B-cMLohE8NL8NNA3keFAqGIcBp7AfJb14/edit?usp=sharing)
   * Alkalmazott technika: Start, Stop, Continue
-- Kerfuś
+- 3\. Retrospective meeting board: [Google Jamboard](https://jamboard.google.com/d/1s1F7KuWG2_pja_eCKuORx55ErlzgvTkDD1acuS_Prpk/viewer?f=1)
+  * Alkalmazott technika: Start, Stop, Continue
