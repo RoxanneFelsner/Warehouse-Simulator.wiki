@@ -103,3 +103,7 @@ WORKAROUND: Saját GitHub használata
   * Alkalmazott technika: Start, Stop, Continue
 - 3\. Retrospective meeting board: [Google Jamboard](https://jamboard.google.com/d/1s1F7KuWG2_pja_eCKuORx55ErlzgvTkDD1acuS_Prpk/viewer?f=1)
   * Alkalmazott technika: Start, Stop, Continue
+
+
+- 4\. Retrospective meeting board: [Google Jamboard](https://jamboard.google.com/d/1vdG6GDekzFhKf_4YlPCUQUh3f5-esAbDuCJhP62_bTE/edit?usp=sharing)
+  * Alkalmazott technika: Start, Stop, Continue
